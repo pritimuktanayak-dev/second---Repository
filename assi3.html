@@ -1,0 +1,172 @@
+<html>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        border-sizing: border-box;
+
+    }
+    header{
+        border: 1px solid black;
+        height: 50px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 5px;
+    }
+    #logo{
+        border: 2px salmon dimgray;
+        height: 55px;
+        width: 55px;
+        background-image: url(img.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        border-radius: 50%;
+        background-color: red;
+    }
+    nav{
+        border-style: 2px solid rgb(180, 171, 105);
+        height: 70%;
+        width: 40%;
+        align-items: center;
+        display: flex;
+        justify-content: space-around;
+        border-radius: 20%;
+
+    }
+    nav a{
+        text-decoration: none;
+        color: rgb(70, 110, 43);
+
+    }
+    #navbtn{
+        height: 60%;
+        width: 9%;
+        border-radius: 20%;
+        outline: none;
+        font-weight: bold;
+        background: rgb(71, 84, 36);
+    }
+    #hero{
+        height: 65vh;
+        width: 100%;
+        background-image:  rgba(0,0,0,0.5);
+        background-image: url(pngtree-website-technology-light-effect-space-background-picture-image_2448023.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+    #hbtn{
+        height: 45px;
+        width: 140px;
+        border: none;
+        border-radius: 8px;
+        background-color: #4e350c;
+        color: white;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s ease;
+}
+
+#hbtn:hover{
+        background-color: #8169544e;
+        transform: scale(1.05);
+}
+.about-section{
+        padding: 80px 10%;
+        background: #f0f6f6;
+        color: white;
+}
+
+.about-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 50px;
+        flex-wrap: wrap;
+}
+
+    .about-image img{
+        width: 320px;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(23, 90, 215, 0.5);
+    }
+
+    .about-content{
+        max-width: 600px;
+    }
+
+    .about-content h2{
+        font-size: 42px;
+        margin-bottom: 20px;
+        color: #00ffff;
+    }   
+
+    .about-content p{
+        font-size: 18px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+        color: #424514;
+    }
+
+    .about-content button{
+        padding: 14px 30px;
+        border: none;
+        background: #0b0f12;
+        color: #3886a7;
+        font-size: 17px;
+        font-weight: bold;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+
+</style>
+<body> 
+    <header>
+    <div id="logo"></div>
+    <nav>
+        <a href="home">Home</a>
+        <a href="about">about</a>
+        <a href="footer">Feedback</a>
+
+        <button id="navbtn">start</button>
+    </nav>
+</header>
+
+<section id="hero">
+    <button id="hbtn">start</button>
+
+</section>
+
+<!-- About Section -->
+<section class="about-section">
+    <div class="about-container">
+
+        <!-- Left Side Image -->
+        <div class="about-image">
+            <img src="image.jpg" alt="Photo">
+        </div>
+
+        <!-- Right Side Content -->
+        <div class="about-content">
+            <h2>About</h2>
+            <p>
+               Hello! I am Pritimukta I am interested in web development. I like creating simple and creative designs using HTML and CSS. I am always eager to learn and grow.
+            </p>
+            <button>More</button>
+        </div>
+
+    </div>
+</section>
+</body>
+</html>

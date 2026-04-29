@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width =device-width" initial-scale="1">
+    <title>Assignment 2 - Navbar & Home</title>
+    </head>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background-image:url(https://thumbs.dreamstime.com/b/time-change-above-mountain-river-forest-day-night-concept-beautiful-nature-scenery-autumn-spruce-trees-shore-synevyr-154708434.jpg);
+            background-size:cover;
+            background-position:center;
+            height:100vh;
+        }
+
+        /* Navbar */
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 50px;
+            background:rgba(0,0,0,0.5);
+        }
+
+        .logo{
+            color:white;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+        }
+
+        nav ul li{
+            margin:0 15px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:orange;
+        }
+
+        nav button{
+            padding:10px 20px;
+            border:none;
+            background:orange;
+            color:white;
+            border-radius:5px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        nav button:hover{
+            background:red;
+        }
+
+        /* Home Section */
+        .home{
+            text-align:center;
+            color:white;
+            margin-top:180px;
+        }
+
+        .home h1{
+            font-size:55px;
+        }
+
+        .home p{
+            font-size:20px;
+            margin:20px 0;
+        }
+
+        .btn{
+            padding:12px 25px;
+            border:none;
+            background:red;
+            color:white;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:18px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:orange;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">MYLOGO</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <button>Login</button>
+    </nav>
+
+    <!-- Home Page -->
+    <section class="home">
+        <h1>Welcome To My Website</h1>
+        <p>Learn HTML & CSS Easily</p>
+        <button class="btn">Explore</button>
+    </section>
+
+</body>
+</html>
