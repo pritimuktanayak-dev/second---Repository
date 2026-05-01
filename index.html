@@ -1,58 +1,128 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card Layout</title>
 
-    <style>
-        body{
-            margin:0;
-            font-family:Arial;
-            background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
-            background-size:cover;
-            text-align:center;
-            color:white;
-        }
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
 
-        /* Navbar */
-        nav{
-            background:rgba(0,0,0,0.5);
-            padding:15px;
-        }
+body{
+    background:#9d9696d2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
 
-        nav a{
-            color:white;
-            margin:0 15px;
-            text-decoration:none;
-        }
+.container{
+    width:800px;
+    height:400px;
+    border:2px solid #690606;
+    display:flex;
+}
 
-        button{
-            padding:8px 15px;
-            background:orange;
-            border:none;
-            color:white;
-            border-radius:5px;
-        }
+.left,.right{
+    width:50%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    border-right:2px solid #6620b5;
+}
 
-        /* Home */
-        h1{
-            margin-top:150px;
-            font-size:40px;
-        }
-    </style>
+.right{
+    border-right:none;
+}
+
+.card{
+    width:220px;
+    height:280px;
+    border:2px solid #4e1465;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+}
+
+.circle-img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    overflow:hidden;
+    border:3px solid #8612908d;
+}
+
+.circle-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+h2{
+    color:#682424;
+}
+
+button{
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background:#9a8216d2;
+    color:hwb(115 5% 57% / 0.864);
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#247464;
+}
+
+.text-box{
+    width:250px;
+    height:100px;
+    border:2px solid #d61b98;
+    color:#a11b1b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:30px;
+    font-size:22px;
+}
+</style>
 </head>
 
 <body>
 
-    <nav>
-        <span>MYLOGO</span>
-        <a href="#">Home</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
-        <button>Login</button>
-    </nav>
+<div class="container">
 
-    <h1>Welcome</h1>
-    <button>Explore</button>
+    <!-- Left Side -->
+    <div class="left">
+        <div class="card">
+            <div class="circle-img">
+                <img src="image.jpg" alt="Profile">
+            </div>
+            <h2>Mukta</h2>
+            <button>Button</button>
+        </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+        <div class="text-box">Text</div>
+        <button>Button</button>
+    </div>
+
+</div>
 
 </body>
 </html>
