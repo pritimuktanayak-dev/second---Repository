@@ -1,43 +1,72 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>2 Section Layout</title>
-
-    <style>
-        body{
-            background: #b01919;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
-
-        .container{
-            display:flex;   /* important */
-            height:100vh;
-        }
-        .card{
-            width: 220;
-            
-        }
-        .left{
-            width:50%;
-            background:lightblue;
-        }
-
-        .right{
-            width:50%;
-            background:lightcoral;
-        }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 
 <body>
-
-<div class="container">
-    <div class="left"></div>
-    <div class="right"></div>
-</div>
-
+    <div class="page">
+        <div class="card">
+            <img src="Doraemon_img.png" alt="doremon">
+            <p id="p"> hello doremon</p>
+            <button>click me</button>
+        </div>
+    </div>
 </body>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    .card {
+        height: 300px;
+        width: 200px;
+        background: rgb(223, 216, 216);
+        border-radius: 24px;
+        padding: 32px;
+        box-shadow: 0 20px 40px rgba(97, 91, 209, 0.12);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-self: auto;
+        margin: 100px auto;
+        box-shadow: solid red;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+        border-radius: 16px;
+        object-fit: cover;
+
+        &:hover {
+            transform: scale(1.05);
+            transition: all 0.3s ease;
+        }
+    }
+
+    #p {
+        font-size: 30px;
+        color: #333;
+        text-align: center;
+        margin: 0;
+    }
+
+    button {
+        height: 50px;
+        width: 100px;
+        background: green;
+        color: white;
+        font-size: 20px;
+        border-radius: 10px;
+        border-color: black;
+        border-width: 2px;
+        border-style: solid;
+    }
+</style>
+
 </html>

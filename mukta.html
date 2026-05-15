@@ -1,64 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name ="viewport"content = "width =device-width" initial-scale="1">
-    <title>css assigenement</title>
-	</head>
-    <style>
-        body {
-            background: black;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animated Button</title>
 
-        .layer1 {
-            width: 600px;
-            height: 350px;
-            border: 3px solid blueviolet;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display: flex;
+      justify-content:center;
+      align-items:center;
+      background: rgb(240, 187, 162);
+    }
+    button{
+      padding:15px 35px;
+      font-size:100px;
+      border:none;
+      border-radius:10px;
+      background:rgb(128, 89, 17);
+      color:white;
+       cursor:pointer;
+        transition:0.4s;
+    }
+    button:hover{
+      transform:scale(1.2);
+      background:red;
+    }
 
-        .layer2 {
-            width: 450px;
-            height: 250px;
-            border: 3px solid purple;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .layer3 {
-            width: 300px;
-            height: 150px;
-            border: 3px solid aqua;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .layer4 {
-            width: 120px;
-            height: 60px;
-            border: 3px solid burlywood;
-        }
-    </style>
+  </style>
 </head>
 
 <body>
 
-<div class="layer1">
-    <div class="layer2">
-        <div class="layer3">
-            <div class="layer4"></div>
-        
-        </div>
-    </div>
-</div>
+  <button>Hello world</button>
 
 </body>
 </html>
