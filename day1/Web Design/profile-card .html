@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Design</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial;
+    }
+
+    body{
+      background:#c7c152;
+      color:rgb(144, 42, 113);
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .container{
+      width:90%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+       gap:50px;
+    }
+
+    .left{
+      width:50%;
+    }
+
+    .left h1{
+      font-size:70px;
+      line-height:80px;
+      margin-bottom:20px;
+    }
+
+    .left p{
+      font-size:20px;
+      color:#6f1515;
+      line-height:35px;
+      margin-bottom:30px;
+    }
+
+    .buttons{
+      display:flex;
+      gap:20px;
+    }
+
+    .btn1{
+      padding:15px 30px;
+      border:none;
+      border-radius:10px;
+      background:#2f6df6;
+      color:white;
+      font-size:18px;
+    }
+
+    .btn2{
+      padding:15px 30px;
+      border:2px solid white;
+      border-radius:10px;
+      background:transparent;
+      color:white;
+      font-size:18px;
+    }
+
+    .right{
+      display:grid;
+      grid-template-columns:repeat(2,200px);
+      gap:20px;
+    }
+
+    .card{
+      height:200px;
+      background:#1b2742;
+      border-radius:40px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-size:30px;
+      font-weight:bold;
+      transition:0.5s;
+    }
+    .blue{
+      background-color:skyblue;
+    }
+    .card:hover{
+           transform:scale(1.05);
+        }
+
+    @media(max-width:768px){
+
+      body{
+        height:auto;
+        padding:40px 0;
+      }
+
+      .container{
+        flex-direction:column;
+      }
+
+      .left{
+        width:100%;
+        text-align:center;
+      }
+
+      .left h1{
+        font-size:45px;
+        line-height:55px;
+      }
+
+      .buttons{
+        justify-content:center;
+      }
+
+      .right{
+        grid-template-columns:1fr;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="left">
+
+      <h1>
+        Learn 
+        Responsive
+        Web Design
+      </h1>
+
+      <p>
+        This section automatically changes layout on mobile,
+        tablet, and desktop using Flexbox, Flex Wrap,
+        and Media Queries.
+      </p>
+
+      <div class="buttons">
+        <button class="btn1">Explore</button>
+        <button class="btn2">Learn More</button>
+      </div>
+
+    </div>
+
+    <div class="right">
+
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">Flexbox</div>
+      <div class="card blue">Media Query</div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
